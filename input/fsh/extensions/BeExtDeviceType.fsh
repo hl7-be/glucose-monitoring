@@ -1,6 +1,6 @@
 Extension: BeExtDeviceType
 Id: be-ext-device-type
-Title: "Device Type"
+Title: "BeExtDeviceType"
 Description: "Extension containing the coded type of a device."
 Context: DiagnosticReport
 

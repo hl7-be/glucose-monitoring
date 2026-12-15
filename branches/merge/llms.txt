@@ -1,0 +1,72 @@
+# hl7.fhir.be.glucose-monitoring#1.0.0: HL7 FHIR Implementation Guide: Glucose Monitoring(en)
+
+## Pages
+
+* [Glucose Monitoring](en/index.md)
+* [Downloads](en/downloads.md)
+* [Spec](en/spec.md)
+* [Artifacts Summary](en/artifacts.md)
+* [Guidance](en/guidance.md)
+* [Changes](en/changes.md)
+
+## Resources
+
+### CodeSystems
+
+* [BeCSDiabetesDeviceType](en/CodeSystem-be-cs-diabetes-device-type.md)
+
+### ValueSets
+
+* [BeVSDiabetesDeviceType](en/ValueSet-be-vs-diabetes-device-type.md)
+* [BeVSDiabetesObservationCategory](en/ValueSet-be-vs-diabetes-observation-category.md)
+* [BeVSDiabetesObservationCode](en/ValueSet-be-vs-diabetes-observation-code.md)
+* [BeVSDiabetesObservationStatus](en/ValueSet-be-vs-diabetes-observation-status.md)
+* [BeVSDiabetesReportCategory](en/ValueSet-be-vs-diabetes-report-category.md)
+* [BeVSDiabetesReportCode](en/ValueSet-be-vs-diabetes-report-code.md)
+* [BeVSDiabetesReportStatus](en/ValueSet-be-vs-diabetes-report-status.md)
+
+### Logicals
+
+* [BeModelDiagnosticReportDiabetes](en/StructureDefinition-BeModelDiagnosticReportDiabetes.md)
+* [BeModelObservationDiabetes](en/StructureDefinition-BeModelObservationDiabetes.md)
+
+### Resource Profiles
+
+* [BeDiagnosticReportDiabetes](en/StructureDefinition-be-diagnostic-report-diabetes.md)
+* [BeObservationDiabetes](en/StructureDefinition-be-observation-diabetes.md)
+
+### Extensions
+
+* [BeExtDeviceType](en/StructureDefinition-be-ext-device-type.md)
+
+### ConceptMaps
+
+* [Diabetes Report Model to BeDiagnosticReportDiabetes Mapping](en/ConceptMap-map-diagnostic-report-diabetes.md)
+* [Diabetes Observation Model to BeObservationDiabetes Mapping](en/ConceptMap-map-observation-diabetes.md)
+
+### ImplementationGuides
+
+* [HL7 FHIR Implementation Guide: Glucose Monitoring](en/ImplementationGuide-hl7.fhir.be.glucose-monitoring.md)
+
+### NamingSystems
+
+* [BeNSDiagnosticReportDiabetes](en/NamingSystem-be-ns-diagnostic-report-diabetes.md)
+* [BeNSObservationDiabetes](en/NamingSystem-be-ns-observation-diabetes.md)
+
+### Examples
+
+* [uc52-bundle (Bundle)](en/Bundle-uc52-bundle.md)
+* [uc53-bundle (Bundle)](en/Bundle-uc53-bundle.md)
+* [Diabetes device report (Composition)](en/Composition-uc52-composition.md)
+* [Diabetes device report (Composition)](en/Composition-uc53-composition.md)
+* [uc53-device (Device)](en/Device-uc53-device.md)
+* [uc52-pdfonly (DiagnosticReport)](en/DiagnosticReport-uc52-pdfonly.md)
+* [uc53-pdf-derived (DiagnosticReport)](en/DiagnosticReport-uc53-pdf-derived.md)
+* [uc53-observation-coefficient-of-variation (Observation)](en/Observation-uc53-observation-coefficient-of-variation.md)
+* [uc53-observation-data-captured (Observation)](en/Observation-uc53-observation-data-captured.md)
+* [uc53-observation-days-sensor-worn (Observation)](en/Observation-uc53-observation-days-sensor-worn.md)
+* [uc53-observation-tar-high (Observation)](en/Observation-uc53-observation-tar-high.md)
+* [uc53-observation-tar-very-high (Observation)](en/Observation-uc53-observation-tar-very-high.md)
+* [uc53-observation-tbr-low (Observation)](en/Observation-uc53-observation-tbr-low.md)
+* [uc53-observation-tbr-very-low (Observation)](en/Observation-uc53-observation-tbr-very-low.md)
+* [uc53-observation-tir (Observation)](en/Observation-uc53-observation-tir.md)

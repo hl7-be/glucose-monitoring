@@ -1,6 +1,8 @@
 Instance: be-ns-observation-diabetes
 InstanceOf: NamingSystem
 Usage: #definition
+Title: "BeNSObservationDiabetes"
+* description = "Naming system for diabetes observation identifiers."
 * name = "BeNSObservationDiabetes"
 * status = #active
 * kind = #identifier

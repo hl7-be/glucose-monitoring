@@ -7,23 +7,23 @@ InstanceOf: Bundle
 * entry[=].fullUrl = "urn:uuid:66442d1d-2a00-45cc-a4bd-b07c2a376212"
 * entry[+].resource = uc53-pdf-derived
 * entry[=].fullUrl = "urn:uuid:6e126868-aa6a-41ef-b7fb-3c8b690d8ffb"
-* entry[+].resource = c611b58d-27bb-49e2-b3ec-bd59e986f5f3
+* entry[+].resource = uc53-observation-coefficient-of-variation
 * entry[=].fullUrl = "urn:uuid:c611b58d-27bb-49e2-b3ec-bd59e986f5f3"
-* entry[+].resource = 397dffb4-a88a-47d0-b10d-beffcbf6157d
+* entry[+].resource = uc53-observation-days-sensor-worn
 * entry[=].fullUrl = "urn:uuid:397dffb4-a88a-47d0-b10d-beffcbf6157d"
-* entry[+].resource = 6756477d-b57a-4611-b048-374d46f52908
+* entry[+].resource = uc53-observation-data-captured
 * entry[=].fullUrl = "urn:uuid:6756477d-b57a-4611-b048-374d46f52908"
-* entry[+].resource = b44fe5d5-f57b-4424-b628-d2baeb447738
+* entry[+].resource = uc53-observation-tar-very-high
 * entry[=].fullUrl = "urn:uuid:b44fe5d5-f57b-4424-b628-d2baeb447738"
-* entry[+].resource = b28ef33b-0480-4bde-a5df-94988813110b
+* entry[+].resource = uc53-observation-tar-high
 * entry[=].fullUrl = "urn:uuid:b28ef33b-0480-4bde-a5df-94988813110b"
-* entry[+].resource = 449a728d-dfb4-422d-94aa-1a2d43849ee5
+* entry[+].resource = uc53-observation-tir
 * entry[=].fullUrl = "urn:uuid:449a728d-dfb4-422d-94aa-1a2d43849ee5"
-* entry[+].resource = a6665182-e11a-40a9-ae83-9b093a353f16
+* entry[+].resource = uc53-observation-tbr-low
 * entry[=].fullUrl = "urn:uuid:a6665182-e11a-40a9-ae83-9b093a353f16"
-* entry[+].resource = 454a29d0-0893-458a-b2e5-25452b89e29a
+* entry[+].resource = uc53-observation-tbr-very-low
 * entry[=].fullUrl = "urn:uuid:454a29d0-0893-458a-b2e5-25452b89e29a"
-* entry[+].resource = device
+* entry[+].resource = uc53-device
 * entry[=].fullUrl = "urn:uuid:ce11c616-6625-4966-8a16-012ee8ff1d8e"
 * timestamp = "2024-11-25T00:00:00.000+01:00"
 
@@ -53,7 +53,7 @@ InstanceOf: BeDiagnosticReportDiabetes
 * category[+] = $sct#408475000
 * category[+] = $sct#394583002
 * code = $sct#439926003
-* extension[device].extension[concept].valueCodeableConcept = https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/NamingSystem/be-ns-diabetes-device-type#701010000576
+* extension[device].valueCodeableConcept = BeCSDiabetesDeviceType#701010000576
 * status = #final
 * presentedForm.data = "JVBERi0xLjANCjEgMCBvYmo8PC9QYWdlcyAyIDAgUj4+ZW5kb2JqIDIgMCBvYmo8PC9LaWRzWzMgMCBSXS9Db3VudCAxPj5lbmRvYmogMyAwIG9iajw8L01lZGlhQm94WzAgMCAzIDNdPj5lbmRvYmoNCnRyYWlsZXI8PC9Sb290IDEgMCBSPj4="
 * presentedForm.contentType = #"application/pdf"
@@ -66,7 +66,7 @@ InstanceOf: BeDiagnosticReportDiabetes
 * result[+] = Reference(urn:uuid:a6665182-e11a-40a9-ae83-9b093a353f16)
 * result[+] = Reference(urn:uuid:454a29d0-0893-458a-b2e5-25452b89e29a)
 
-Instance: c611b58d-27bb-49e2-b3ec-bd59e986f5f3
+Instance: uc53-observation-coefficient-of-variation
 InstanceOf: BeObservationDiabetes
 Description: "Coefficient of variation"
 * identifier[UUID][+].system = "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/NamingSystem/be-ns-observation-diabetes"
@@ -80,7 +80,7 @@ Description: "Coefficient of variation"
 * extension[BeExtRecorder].valueReference.identifier.value = "0403044007"
 * category[+] = $sct#439926003
 * category[+] = $sct#258090004
-* code = $sct#778232399
+* code = $sct#141121000172108
 * device = Reference(urn:uuid:ce11c616-6625-4966-8a16-012ee8ff1d8e)
 * status = #final
 * valueQuantity.value = 6
@@ -94,7 +94,7 @@ Description: "Coefficient of variation"
 * referenceRange.high.code = #"%"
 * referenceRange.high.system = "http://unitsofmeasure.org"
 
-Instance: 397dffb4-a88a-47d0-b10d-beffcbf6157d
+Instance: uc53-observation-days-sensor-worn
 InstanceOf: BeObservationDiabetes
 Description: "Days sensor worn"
 * identifier[UUID][+].system = "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/NamingSystem/be-ns-observation-diabetes"
@@ -108,7 +108,7 @@ Description: "Days sensor worn"
 * extension[BeExtRecorder].valueReference.identifier.value = "0403044007"
 * category[+] = $sct#439926003
 * category[+] = $sct#258090004
-* code = $sct#757492266
+* code = $sct#141131000172106
 * device = Reference(urn:uuid:ce11c616-6625-4966-8a16-012ee8ff1d8e)
 * status = #final
 * valueQuantity.value = 14
@@ -124,7 +124,7 @@ Description: "Days sensor worn"
 
 
 
-Instance: 6756477d-b57a-4611-b048-374d46f52908
+Instance: uc53-observation-data-captured
 InstanceOf: BeObservationDiabetes
 Description: "% Data Captured"
 * identifier[UUID][+].system = "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/NamingSystem/be-ns-observation-diabetes"
@@ -138,7 +138,7 @@ Description: "% Data Captured"
 * extension[BeExtRecorder].valueReference.identifier.value = "0403044007"
 * category[+] = $sct#439926003
 * category[+] = $sct#258090004
-* code = $sct#242282937
+* code = $sct#141181000172107
 * device = Reference(urn:uuid:ce11c616-6625-4966-8a16-012ee8ff1d8e)
 * status = #final
 * valueQuantity.value = 96
@@ -153,7 +153,7 @@ Description: "% Data Captured"
 * referenceRange.low.system = "http://unitsofmeasure.org"
 
 
-Instance: b44fe5d5-f57b-4424-b628-d2baeb447738
+Instance: uc53-observation-tar-very-high
 InstanceOf: BeObservationDiabetes
 Description: "TAR-Very high"
 * identifier[UUID][+].system = "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/NamingSystem/be-ns-observation-diabetes"
@@ -167,7 +167,7 @@ Description: "TAR-Very high"
 * extension[BeExtRecorder].valueReference.identifier.value = "0403044007"
 * category[+] = $sct#439926003
 * category[+] = $sct#258090004
-* code = $sct#124011008
+* code = $sct#141201000172108
 * device = Reference(urn:uuid:ce11c616-6625-4966-8a16-012ee8ff1d8e)
 * status = #final
 * valueQuantity.value = 20
@@ -183,7 +183,7 @@ Description: "TAR-Very high"
 * referenceRange.appliesTo.text = "≥ 250 mg/dL"
 
 
-Instance: b28ef33b-0480-4bde-a5df-94988813110b
+Instance: uc53-observation-tar-high
 InstanceOf: BeObservationDiabetes
 Description: "TAR-High"
 * identifier[UUID][+].system = "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/NamingSystem/be-ns-observation-diabetes"
@@ -197,7 +197,7 @@ Description: "TAR-High"
 * extension[BeExtRecorder].valueReference.identifier.value = "0403044007"
 * category[+] = $sct#439926003
 * category[+] = $sct#258090004
-* code = $sct#865587343
+* code = $sct#141191000172105
 * device = Reference(urn:uuid:ce11c616-6625-4966-8a16-012ee8ff1d8e)
 * status = #final
 * valueQuantity.value = 23
@@ -212,7 +212,7 @@ Description: "TAR-High"
 * referenceRange.high.system = "http://unitsofmeasure.org"
 * referenceRange.appliesTo.text = "≥180 mg/dL, <250 mg/dL"
 
-Instance: 449a728d-dfb4-422d-94aa-1a2d43849ee5
+Instance: uc53-observation-tir
 InstanceOf: BeObservationDiabetes
 Description: "TIR"
 * identifier[UUID][+].system = "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/NamingSystem/be-ns-observation-diabetes"
@@ -226,7 +226,7 @@ Description: "TIR"
 * extension[BeExtRecorder].valueReference.identifier.value = "0403044007"
 * category[+] = $sct#439926003
 * category[+] = $sct#258090004
-* code = $sct#438565545
+* code = $sct#141231000172103	
 * device = Reference(urn:uuid:ce11c616-6625-4966-8a16-012ee8ff1d8e)
 * status = #final
 * valueQuantity.value = 47
@@ -243,7 +243,7 @@ Description: "TIR"
 
 
 
-Instance: a6665182-e11a-40a9-ae83-9b093a353f16
+Instance: uc53-observation-tbr-low
 InstanceOf: BeObservationDiabetes
 Description: "TBR Time below range - low"
 * identifier[UUID][+].system = "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/NamingSystem/be-ns-observation-diabetes"
@@ -257,7 +257,7 @@ Description: "TBR Time below range - low"
 * extension[BeExtRecorder].valueReference.identifier.value = "0403044007"
 * category[+] = $sct#439926003
 * category[+] = $sct#258090004
-* code = $sct#278399267
+* code = $sct#141211000172106
 * device = Reference(urn:uuid:ce11c616-6625-4966-8a16-012ee8ff1d8e)
 * status = #final
 * valueQuantity.value = 4
@@ -273,7 +273,7 @@ Description: "TBR Time below range - low"
 * referenceRange.appliesTo.text = "≥54 mg/dL, <70 mg/dL"
 
 
-Instance: 454a29d0-0893-458a-b2e5-25452b89e29a
+Instance: uc53-observation-tbr-very-low
 InstanceOf: BeObservationDiabetes
 Description: "TBR Time below range – very low"
 * identifier[UUID][+].system = "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/NamingSystem/be-ns-observation-diabetes"
@@ -287,7 +287,7 @@ Description: "TBR Time below range – very low"
 * extension[BeExtRecorder].valueReference.identifier.value = "0403044007"
 * category[+] = $sct#439926003
 * category[+] = $sct#258090004
-* code = $sct#364527445
+* code = $sct#141221000172101
 * device = Reference(urn:uuid:ce11c616-6625-4966-8a16-012ee8ff1d8e)
 * status = #final
 * valueQuantity.value = 6
@@ -302,9 +302,9 @@ Description: "TBR Time below range – very low"
 * referenceRange.high.system = "http://unitsofmeasure.org"
 * referenceRange.appliesTo.text = "< 54 mg/dL"
 
-Instance: device
+Instance: uc53-device
 InstanceOf: Device
-* type.coding.system = "https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/NamingSystem/be-ns-diabetes-device-type"
-* type.coding.code = #701010000576
+Description: "uc53-device"
+* type = BeCSDiabetesDeviceType#701010000576
 
 

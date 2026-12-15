@@ -1,6 +1,8 @@
 Instance: be-ns-diagnostic-report-diabetes
 InstanceOf: NamingSystem
 Usage: #definition
+Title: "BeNSDiagnosticReportDiabetes"
+* description = "Naming system for diabetes diagnostic report identifiers"
 * name = "BeNSDiagnosticReportDiabetes"
 * status = #active
 * kind = #identifier

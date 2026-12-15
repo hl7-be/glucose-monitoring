@@ -9,13 +9,12 @@
 
 id: hl7.fhir.be.glucose-monitoring
 canonical: https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring
-url: https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring
-name: Glucose Monitoring
+name: GlucoseMonitoring
 title: "HL7 FHIR Implementation Guide: Glucose Monitoring"
 description: "HL7 FHIR Implementation Guide: Glucose Monitoring"
-status: draft
+status: active
 license: CC0-1.0
-date: 2020-02-26
+date: 2026-12-11
 version: 1.0.0
 
 # Although fhirVersions is 0..* in the ImplementationGuide resource
@@ -129,13 +128,13 @@ jurisdiction: urn:iso:std:iso:3166#BE "Belgium"
 # with supported extensions (e.g., .md/.xml) will be treated as
 # sub-pages.
 pages:
-  index.xml:
+  index.md:
     title: Glucose Monitoring
-  guidance.xml:
+  guidance.md:
     title: Guidance
   spec.md:
-  changes.xml:
-  downloads.xml:
+  changes.md:
+  downloads.md:
 
 
 
@@ -163,14 +162,14 @@ pages:
 menu:
   Home: index.html
   Guidance: guidance.html
-  Artifacts:
-    Logical Models: artifacts.html#structures-logical-models
-    Profiles: artifacts.html#structures-resource-profiles
-    Value Sets: artifacts.html#terminology-value-sets
-    Naming Systems: artifacts.html#terminology-naming-systems
-    Examples: artifacts.html#example-example-instances
+  Artifacts: artifacts.html
+    #Logical Models: artifacts.html#structures-logical-models
+    #Profiles: artifacts.html#structures-resource-profiles
+    #Value Sets: artifacts.html#terminology-value-sets
+    #Naming Systems: artifacts.html#terminology-naming-systems
+    #Examples: artifacts.html#example-example-instances
   Downloads: downloads.html
-#  History: http://hl7.org/fhir/us/example/history.html
+  History: https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/history.html
 
 # The parameters property represents IG.definition.parameter. Rather
 # than a list of code/value pairs (as in the ImplementationGuide
@@ -187,7 +186,13 @@ parameters:
   apply-jurisdiction: 'true'
   apply-publisher: 'true'
   apply-version: 'true'
-  path-expansion-params: Parameters-terminology-expansion.json
+  excludettl: true
+  path-history: https://www.ehealth.fgov.be/standards/fhir/glucose-monitoring/history.html
+  path-expansion-params: ../../Parameters-terminology-expansion.json
+  produce-jekyll-data: true
+  auto-oid-root: 2.16.840.1.113883.4.642.40.200.17
+  globals-in-artifacts: true
+  term-params-in-artifacts: true
 
 # The FSHOnly flag indicates if only FSH resources should be exported.
 # If set to true, no IG related content will be generated.
@@ -200,9 +205,9 @@ FSHOnly: false
 
 
 dependencies:
-  hl7.fhir.be.core: current
-  hl7.fhir.be.core-clinical: current
-  hl7.fhir.extensions.r5: 4.0.1  
+  hl7.fhir.be.core: 2.3.0
+  hl7.fhir.be.core-clinical: 1.5.0
+  hl7.fhir.uv.xver-r5.r4: 0.1.0  
 
 resources:
   Bundle/uc52-bundle:
@@ -223,19 +228,21 @@ resources:
   Composition/uc53-composition:
     name: Use case 5.3 (Composition)
     description: Index page of the Bundle
-  Observation/c611b58d-27bb-49e2-b3ec-bd59e986f5f3:
-    name: Use case 5.3 (Observation)
-  Observation/397dffb4-a88a-47d0-b10d-beffcbf6157d:
-    name: Use case 5.3 (Observation)
-  Observation/6756477d-b57a-4611-b048-374d46f52908:
-    name: Use case 5.3 (Observation)
-  Observation/b28ef33b-0480-4bde-a5df-94988813110b:
-    name: Use case 5.3 (Observation)
-  Observation/449a728d-dfb4-422d-94aa-1a2d43849ee5:
-    name: Use case 5.3 (Observation)
-  Observation/a6665182-e11a-40a9-ae83-9b093a353f16:
-    name: Use case 5.3 (Observation)
-  Observation/454a29d0-0893-458a-b2e5-25452b89e29a:
-    name: Use case 5.3 (Observation)
-  Device/device:
+  Observation/uc53-observation-coefficient-of-variation:
+    name: Use case 5.3 (Coefficient of variation Observation)
+  Observation/uc53-observation-days-sensor-worn:
+    name: Use case 5.3 (Days sensor worn Observation)
+  Observation/uc53-observation-data-captured:
+    name: Use case 5.3 (% Data Captured Observation)
+  Observation/uc53-observation-tar-very-high:
+    name: Use case 5.3 (TAR-Very high Observation)
+  Observation/uc53-observation-tar-high:
+    name: Use case 5.3 (TAR-High Observation)
+  Observation/uc53-observation-tir:
+    name: Use case 5.3 (TIR Observation)
+  Observation/uc53-observation-tbr-low:
+    name: Use case 5.3 (TBR Time below range - low Observation)
+  Observation/uc53-observation-tbr-very-low:
+    name: Use case 5.3 (TBR Time below range – very low Observation)
+  Device/uc53-device:
     name: Use case 5.3 (Device)

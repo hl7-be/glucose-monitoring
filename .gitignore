@@ -13,6 +13,8 @@ fsh-generated
 # Windows generated files #
 ###########################
 Thumbs.db
+.index.db
+.index.json
 
 # OS generated files #
 ######################
@@ -22,3 +24,7 @@ Thumbs.db
 # backup files #
 ################
 *.bak
+
+# IG Publisher package index caches #
+.index.db
+.index.json
